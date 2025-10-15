@@ -1,0 +1,6 @@
+streamlit
+nltk
+transformers
+datasets
+rouge-score
+matplotlib

@@ -1,0 +1,20 @@
+# Unified requirements for the Summarization Dashboard (all versions)
+
+# Core libraries
+transformers
+datasets
+rouge-score
+nltk
+sentencepiece
+accelerate
+
+# Visualization
+matplotlib
+
+# Dashboard frameworks
+streamlit
+pyngrok
+evaluate
+gradio
+plotly
+dash
